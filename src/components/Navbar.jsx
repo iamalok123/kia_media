@@ -42,7 +42,7 @@ const Navbar = () => {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="assets/kiamedia.jpeg"
+              src="logo.png"
               alt="Kia Socioverse"
               className="h-12 w-auto mt-2 object-contain"
             />

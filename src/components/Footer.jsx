@@ -63,7 +63,7 @@ const Footer = () => {
           >
             <div className="flex items-center gap-2 mb-4">
               <img
-                src="assets/kiamedia.jpeg"
+                src="logo.png"
                 alt="KIA Socioverse "
                 className="h-14 w-auto object-contain"
               />
