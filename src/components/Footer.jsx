@@ -64,7 +64,7 @@ const Footer = () => {
             <div className="flex items-center gap-2 mb-4">
               <img
                 src="assets/kiamedia.jpeg"
-                alt="Kia Mediaworks"
+                alt="KIA Socioverse "
                 className="h-14 w-auto object-contain"
               />
             </div>
@@ -202,7 +202,7 @@ const Footer = () => {
         <div className="border-t border-purple-900/30 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-sm">
-              © 2025 Kia Mediaworks. All rights reserved.
+              © 2025 KIA Socioverse . All rights reserved.
             </p>
             <div className="flex gap-6">
               <a href="#" className="text-gray-500 hover:text-purple-400 transition-colors text-sm">

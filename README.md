@@ -1,9 +1,9 @@
-# 🎵 Kia Mediaworks - Portfolio Website
+# 🎵 KIA Socioverse - Portfolio Website
 
 **🌐 Live Website:** [https://kia-mediaworks.vercel.app](https://kia-mediaworks.vercel.app)
 
 
-A premium, dark-themed one-page portfolio website for Kia Mediaworks - showcasing high-reach music and brand promotions through an extensive Instagram network of 800+ pages.
+A premium, dark-themed one-page portfolio website for KIA Socioverse  - showcasing high-reach music and brand promotions through an extensive Instagram network of 800+ pages.
 
 ---
 
@@ -215,4 +215,4 @@ This project is private and proprietary.
 
 ---
 
-**Built with ❤️ for Kia Mediaworks**
+**Built with ❤️ for KIA Socioverse **

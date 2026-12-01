@@ -43,7 +43,7 @@ const Navbar = () => {
           >
             <img
               src="assets/kiamedia.jpeg"
-              alt="Kia Mediaworks"
+              alt="Kia Socioverse"
               className="h-12 w-auto mt-2 object-contain"
             />
           </motion.div>

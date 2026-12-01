@@ -37,7 +37,7 @@ return(
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
-          Why Kia Mediaworks?
+          Why Kia Socioverse?
         </motion.h2>
         
         <div className="flex flex-wrap justify-center gap-4 max-w-5xl mx-auto">

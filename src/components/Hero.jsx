@@ -41,7 +41,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-3xl md:text-5xl lg:text-6xl font-black leading-[1.2] tracking-tight text-white max-w-5xl mx-auto"
         >
-          Kia Media Works <br />
+          KIA Socioverse<br />
           <span className="bg-clip-text text-transparent bg-linear-to-r from-purple-500 to-pink-500 ">
             Organic Instagram Marketing & Editing for Music Labels, OTT Platforms & Entertainment Brands
           </span>
